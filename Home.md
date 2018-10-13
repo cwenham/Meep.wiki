@@ -4,4 +4,4 @@
 
 ## Creating Plugins
 
-   * [Best practices](Creating-Plugins:-Best-Practices)
+   * [Best practices](Creating Plugins: Best Practices)
