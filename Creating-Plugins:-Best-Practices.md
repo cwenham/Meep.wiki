@@ -1,5 +1,3 @@
-# Creating Plugins: Best Practices
-
 ## Keep it Asynchronous
 
 When overriding HandleMessage, make it `async` like this:
