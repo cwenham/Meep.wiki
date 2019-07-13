@@ -1,4 +1,11 @@
-Meep can act as a fully functional HTTP or TCP server, and operates on the fundamental assumption that *every inbound connection attempt is itself a Message*. I.E.: it's not just that a client connection can request pages or Messages or send us Messages, but the fact of the attempt to connect is also a Message that goes into a pipeline.
+Meep can act as a fully functional HTTP or TCP server, and operates on the fundamental assumption that **every inbound connection attempt is itself a Message**. I.E.: it's not just that a client connection can request pages or Messages or send us Messages, but the fact of the attempt to connect is also a Message that goes into a pipeline.
+
+So a Meep Message can be things like:
+
+1. "It's now 12:05:25 UTC!"
+2. "Motion was detected in your Main Hallway"
+3. "David Byrne just posted 'How do I work this?' to the technical support forum"
+4. **"Someone just tried to connect on port 7769"**
 
 That means every HTTP or TCP service begins with &lt;Listen&gt; or &lt;TcpListen&gt; as a fountainhead, and the Messages they send downstream contain live connections that you can use to respond to the client.
 
