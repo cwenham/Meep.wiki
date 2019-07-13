@@ -1,4 +1,4 @@
-Meep can act as a fully functional HTTP or TCP server, and operates on the fundamental assumption that **every inbound connection attempt is itself a Message**. I.E.: it's not just that a client connection can request pages or Messages or send us Messages, but the fact of the attempt to connect is also a Message that goes into a pipeline.
+Meep can act as a fully functional HTTP or TCP server, and operates on the fundamental assumption that **every inbound connection attempt is itself a Message**. I.E.: it's not just that a client connection can request pages or Messages or send us Messages, but the fact of the attempt to connect is also a Message that goes into a pipeline, and that's how every client-server interaction begins in Meep.
 
 So a Meep Message can be things like:
 
