@@ -1,6 +1,6 @@
 Meep can act as a fully functional HTTP or TCP server, and operates on the fundamental assumption that *every inbound connection attempt is itself a Message*. I.E.: it's not just that a client connection can request pages or Messages or send us Messages, but the fact of the attempt to connect is also a Message that goes into a pipeline.
 
-That means every HTTP or TCP service begins with <Listen> or <TcpListen> as a fountainhead, and the Messages they send downstream contain live connections that you can use to respond to the client.
+That means every HTTP or TCP service begins with &lt;Listen&gt; or &lt;TcpListen&gt; as a fountainhead, and the Messages they send downstream contain live connections that you can use to respond to the client.
 
 This also means that the connections themselves can be filtered, batched and modified by any standard, custom or third-party Meep module as it moves through the pipeline (E.G.: route by the client's IP address or time of day, batch them into chunks within the timeout period so you can respond in bursts for efficiency, spread many requests or connections across multiple threads, and so-on). 
 
